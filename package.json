@@ -1,0 +1,4 @@
+ {
+    "name": "halum-electron-test",
+    "main": "src-electron/main.js"
+  }

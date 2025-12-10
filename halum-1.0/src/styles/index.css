@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@theme {
+    /* Brand Colors */
+    --color-primary: #FF5C00;
+    --color-success: #0BDA51;
+
+    /* Typography */
+    --font-family: 'Space Grotesk', -apple-system, system-ui, sans-serif;
+
+    /* Animation */
+    --duration-fast: 200ms;
+    --duration-normal: 300ms;
+    --easing-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Border Radius */
+    --radius-sm: 6px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+}
+
+@layer base {
+    :root {
+        --background: 0 0% 100%;
+        --foreground: 0 0% 10%;
+        --card: 0 0% 96%;
+        --card-foreground: 0 0% 10%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 0 0% 10%;
+        --primary: 16 100% 50%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 0 0% 96%;
+        --secondary-foreground: 0 0% 10%;
+        --muted: 0 0% 96%;
+        --muted-foreground: 0 0% 42%;
+        --accent: 0 0% 96%;
+        --accent-foreground: 0 0% 10%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 0 0% 89%;
+        --input: 0 0% 89%;
+        --ring: 16 100% 50%;
+        --radius: var(--radius-md);
+    }
+
+    .dark {
+        --background: 0 0% 0%;
+        --foreground: 0 0% 100%;
+        --card: 0 0% 10%;
+        --card-foreground: 0 0% 100%;
+        --popover: 0 0% 0%;
+        --popover-foreground: 0 0% 100%;
+        --primary: 16 100% 50%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 0 0% 10%;
+        --secondary-foreground: 0 0% 100%;
+        --muted: 0 0% 10%;
+        --muted-foreground: 0 0% 61%;
+        --accent: 0 0% 10%;
+        --accent-foreground: 0 0% 100%;
+        --destructive: 0 63% 31%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 0 0% 16%;
+        --input: 0 0% 16%;
+        --ring: 16 100% 50%;
+    }
+
+    * {
+        border-color: hsl(var(--border));
+    }
+
+    body {
+        background-color: hsl(var(--background));
+        color: hsl(var(--foreground));
+        font-family: var(--font-family);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        /* Smooth theme transition */
+        transition: background-color 500ms ease-in-out, color 500ms ease-in-out;
+    }
+}
+
+@layer utilities {
+    .button-hover {
+        transition: all var(--duration-fast) var(--easing-smooth);
+    }
+
+    .button-hover:hover {
+        transform: scale(1.02);
+        filter: brightness(1.1);
+    }
+
+    .button-hover:active {
+        transform: scale(0.98);
+    }
+
+    .success-state {
+        background-color: var(--color-success) !important;
+    }
+
+    .theme-transition {
+        transition: background-color var(--duration-normal) var(--easing-smooth),
+            color var(--duration-normal) var(--easing-smooth),
+            border-color var(--duration-normal) var(--easing-smooth);
+    }
+}

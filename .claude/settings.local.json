@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "SlashCommand(/bmad:bmm:workflows:architecture)",
+      "mcp__exa__web_search_exa",
+      "SlashCommand(/bmad:bmm:workflows:sprint-planning)",
+      "Bash(npm --version)",
+      "Bash(cargo:*)",
+      "Bash(rustc:*)",
+      "Bash(source:*)",
+      "Bash(export:*)",
+      "Bash(npm create tauri-app@latest:*)",
+      "Bash(npx create-tauri-app:*)",
+      "Bash(~/.cargo/bin/cargo create-tauri-app:*)",
+      "Bash(npm install)",
+      "Bash(~/.cargo/bin/cargo check:*)",
+      "Bash(~/.cargo/bin/cargo:*)",
+      "Bash(curl:*)",
+      "Bash(dir:*)",
+      "Bash(if not exist halum-electron mkdir halum-electron)",
+      "Bash(if not exist halum-tauri-reference mkdir halum-tauri-reference)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

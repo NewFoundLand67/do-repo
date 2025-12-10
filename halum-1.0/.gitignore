@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-electron
+release
+ai-service/venv
+ai-service/__pycache__
+.env
+.DS_Store
+nul
+*.db
+*.db-journal

@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+.venv/
+env/
+__pycache__/
+
+# Build outputs
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# System files
+.DS_Store
+Thumbs.db
+Halum-Reference(For1.0)/
+
+nul

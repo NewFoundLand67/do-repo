@@ -1,0 +1,14 @@
+# Central default model mapping for BMAD clients
+# Enables a preferred model for each supported client/IDE.
+# To prefer Claude Haiku 4.5 for all clients, set the value to "claude-haiku-4.5".
+
+default_model: "claude-haiku-4.5"
+
+# Per-client overrides (optional)
+clients:
+  claude-code: "claude-haiku-4.5"
+  gemini: "claude-haiku-4.5"
+  cursor: "claude-haiku-4.5"
+  qwen-code: "claude-haiku-4.5"
+  github-copilot: "claude-haiku-4.5"
+  gema-ui: "claude-haiku-4.5"

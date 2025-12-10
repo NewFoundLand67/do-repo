@@ -1,0 +1,35 @@
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# AI/ML Core - Using latest compatible versions
+torch
+torchvision
+transformers
+
+# Image Processing
+Pillow
+opencv-python
+rawpy
+pillow-heif
+
+# CLIP Model
+ftfy
+regex
+tqdm
+git+https://github.com/openai/CLIP.git
+
+# Vector Operations
+numpy
+scipy
+
+# Database
+aiosqlite
+
+# LLM Integration
+ollama
+
+# Utilities
+python-dotenv
+pydantic==2.5.0
